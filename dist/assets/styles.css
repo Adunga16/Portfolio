@@ -78,3 +78,15 @@
 
 /* Original GuardChain case study panels, at their full proportions. */
 .case-study-panels{width:min(100%,1440px);margin-inline:auto;background:#141414}.case-study-panels>img{display:block;width:100%;height:auto;margin:0}.full-visual-study .case-hero{padding-bottom:3rem}
+
+/* Detailed UI/UX product studies */
+.study-role{padding-block:3rem;border-bottom:1px solid var(--color-line)}
+.study-role>p:last-child,.study-section>p:last-of-type{max-width:760px;font-size:clamp(1rem,1.5vw,1.2rem);line-height:1.8;color:var(--color-muted)}
+.study-section{padding-block:3.5rem}.study-section h2,.study-flow h2{font-size:clamp(1.8rem,3.5vw,3rem);line-height:1.2;margin:0 0 1.5rem}
+.study-section .eyebrow{margin-bottom:1rem}.study-flow{padding-block:2rem 3.5rem}
+.study-flow ol{display:flex;flex-wrap:wrap;gap:12px;list-style:none;padding:0;counter-reset:study-step}
+.study-flow li{flex:1 1 150px;padding:24px;background:var(--color-surface);border:1px solid var(--color-line);border-radius:12px;line-height:1.5}
+.study-flow li:before{counter-increment:study-step;content:counter(study-step);display:block;margin-bottom:16px;color:var(--accent-current);font-size:1.5rem}
+.study-figma-frame{display:block;width:100%;height:850px;border:1px solid var(--color-line);border-radius:16px;background:#181818;margin-block:2rem 1rem}
+.study-source-link{color:var(--color-ink);text-underline-offset:5px}
+@media(max-width:600px){.study-figma-frame{height:740px}.study-section{padding-block:2.5rem}.study-flow li{flex-basis:42%;padding:18px}}

@@ -1,0 +1,69 @@
+{
+  "meatng": {
+    "source": "https://www.figma.com/proto/kRS8BFPiKj3v58s53SLum2/Loxford-and-Fooding-Branding-Board-Copy?node-id=7149-317&starting-point-node-id=8343%3A391&scaling=scale-down&content-scaling=fixed",
+    "sourceLabel": "Open MeatNG prototype in Figma",
+    "intro": "A mobile shopping experience for ordering meat, managing delivery boxes, and discovering member benefits.",
+    "role": "I designed the MeatNG mobile app as part of my role at Loxford Trading Limited.",
+    "sections": [
+      {
+        "title": "The product",
+        "text": "MeatNG brings beef, poultry, and specialty cuts into a mobile ordering experience. Alongside individual purchases, the prototype introduces recurring meat boxes and the Meat Lovers Club."
+      },
+      {
+        "title": "Introducing the service",
+        "text": "The onboarding presents one benefit at a time. Large product and lifestyle images lead each screen, followed by a short headline, supporting copy, and a clear next action. The green and white palette carries the MeatNG identity through the introduction."
+      },
+      {
+        "title": "Making recurring orders understandable",
+        "text": "The monthly-box screen explains that customers can build a box and pause, skip, or reschedule deliveries. Putting that information before the shopping experience makes the subscription offer and its flexibility visible from the start."
+      },
+      {
+        "title": "Showing value beyond the order",
+        "text": "The Meat Lovers Club screen introduces rewards, priority access, special offers, and member content. A shared-meal image connects these benefits to the social experience around food."
+      }
+    ],
+    "flows": [
+      "Discover the service",
+      "Understand monthly boxes",
+      "Explore member benefits",
+      "Get started"
+    ],
+    "visualTitle": "Explore the mobile app",
+    "visualText": "Move through the original Figma prototype to see the screens and interactions in context.",
+    "embed": "https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Fproto%2FkRS8BFPiKj3v58s53SLum2%2FLoxford-and-Fooding-Branding-Board-Copy%3Fnode-id%3D7149-317%26starting-point-node-id%3D8343%253A391%26scaling%3Dscale-down%26content-scaling%3Dfixed"
+  },
+  "bpayex": {
+    "source": "https://www.figma.com/design/vQc3q36Vf0rYE3FmTcxUrQ/Product-v.2.1?node-id=165-20676",
+    "sourceLabel": "Open Bpayex designs in Figma",
+    "intro": "A redesign and rebrand spanning Bpayex mobile and web experiences for digital assets and local-currency transactions.",
+    "role": "I worked on the redesign and rebrand of Bpayex mobile and web experiences while working part-time at Bonustech.",
+    "sections": [
+      {
+        "title": "The product",
+        "text": "Bpayex brings cryptocurrency trading and wallet activity into one product. Its interface needs to make balances, transaction types, and the next step easy to distinguish across mobile and web."
+      },
+      {
+        "title": "Organising a complex product",
+        "text": "The design file separates the mobile app, web app, website, administration, and design system. This keeps the different surfaces visible while allowing related product flows to be reviewed together."
+      },
+      {
+        "title": "Making transaction stages explicit",
+        "text": "The mobile designs include separate screens for selecting a coin or network, entering transaction details, reviewing a withdrawal, authorising it, and confirming completion. These stages give each decision and result its own place in the flow."
+      },
+      {
+        "title": "Designing for more than the happy path",
+        "text": "The file also includes BVN failure, registration completion, copied-address feedback, and local-currency top-up states. Showing these alongside the core flows makes the less straightforward moments part of the interface design."
+      }
+    ],
+    "flows": [
+      "Choose coin or network",
+      "Enter transaction details",
+      "Review",
+      "Authorise",
+      "Confirm completion"
+    ],
+    "visualTitle": "Explore the original product designs",
+    "visualText": "The embedded Figma file opens on the mobile-app page. Pan and zoom to inspect the screens, or open the file in Figma for a larger view.",
+    "embed": "https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Fdesign%2FvQc3q36Vf0rYE3FmTcxUrQ%2FProduct-v.2.1%3Fnode-id%3D165-20676"
+  }
+}

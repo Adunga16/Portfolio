@@ -1,0 +1,37 @@
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const vm = require('node:vm');
+const path = require('node:path');
+const script = fs.readFileSync(path.join(__dirname, '../dist/assets/portfolio-routing.js'), 'utf8');
+function setup(hostname, pathname = '/', search = '', hash = '') {
+  const events = [];
+  const window = { location: {hostname, pathname, search, hash, replace: url => events.push(['redirect', url])}, history: {state: {portfolioY: 42}, replaceState: (state, _, url) => events.push(['replace', url, state])} };
+  vm.runInNewContext(script, {window});
+  return {routing: window.PortfolioRouting, events};
+}
+const ui = setup('dominic-onuminya-portfolio.vercel.app').routing;
+const graphics = setup('onuminya-dominic.vercel.app').routing;
+assert.equal(ui.internalPath('/'), '/uiux');
+assert.equal(graphics.internalPath('/'), '/graphic');
+assert.equal(ui.internalPath('/meatng'), '/uiux/meatng');
+assert.equal(graphics.internalPath('/collections/afriscale-branding'), '/graphic/collections/afriscale-branding');
+assert.equal(ui.internalPath('/about'), '/about');
+assert.equal(graphics.internalPath('/about'), '/graphic/about');
+assert.equal(ui.publicUrl('/uiux'), '/');
+assert.equal(ui.publicUrl('/uiux/goalpaddy#goals'), '/goalpaddy#goals');
+assert.equal(graphics.publicUrl('/graphic#work'), '/#work');
+assert.equal(graphics.publicUrl('/graphic/carousels/meatng-family'), '/carousels/meatng-family');
+assert.equal(ui.publicUrl('/graphic'), 'https://onuminya-dominic.vercel.app/');
+assert.equal(graphics.publicUrl('/uiux/meatng'), 'https://dominic-onuminya-portfolio.vercel.app/meatng');
+assert.equal(graphics.publicUrl('mailto:kingaduns16@gmail.com'), 'mailto:kingaduns16@gmail.com');
+assert.equal(setup('localhost').routing.publicUrl('/graphic'), '/graphic');
+assert.equal(setup('onuminya-dominic-preview-team.vercel.app').routing.internalPath('/'), '/graphic');
+const legacy = setup('dominic-onuminya-portfolio.vercel.app', '/uiux/goalpaddy', '?ref=old', '#goals');
+legacy.routing.canonicalize();
+assert.equal(legacy.events[0][1], '/goalpaddy?ref=old#goals');
+assert.equal(legacy.events[0][2].portfolioY, 42);
+const cross = setup('dominic-onuminya-portfolio.vercel.app', '/graphic/collections/church-designs');
+cross.routing.canonicalize();
+assert.equal(cross.events[0][0], 'redirect');
+assert.equal(cross.events[0][1], 'https://onuminya-dominic.vercel.app/collections/church-designs');
+console.log('Passed host routing, clean links, legacy paths, preview hosts, and preserved scroll state.');

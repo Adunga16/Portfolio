@@ -9,5 +9,17 @@
       "source": "/((?!.*\\.).*)",
       "destination": "/index.html"
     }
+  ],
+  "redirects": [
+    {
+      "source": "/uiux/:path*",
+      "destination": "https://dominic-onuminya-portfolio.vercel.app/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/graphic/:path*",
+      "destination": "https://onuminya-dominic.vercel.app/:path*",
+      "permanent": true
+    }
   ]
 }

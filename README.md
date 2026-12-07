@@ -32,3 +32,11 @@ Carousel slide manifests are in `content/carousels.json`. MeatNG has 5 slides an
 ## Vercel deployment
 
 Import `Adunga16/Portfolio` with the repository root as the Root Directory and `main` as the production branch. The committed `vercel.json` serves the existing `dist` directory without installation or compilation and routes extensionless application URLs to `index.html`. This supports direct links and refreshes on project pages.
+
+## Separate portfolio addresses
+
+UI/UX uses `https://dominic-onuminya-portfolio.vercel.app/`. Graphic design uses `https://onuminya-dominic.vercel.app/`. Both Vercel projects should connect to `Adunga16/Portfolio`, production branch `main`, with the repository root as Root Directory. The shared Vercel configuration serves `dist`.
+
+`dist/assets/portfolio-routing.js` selects the portfolio by hostname and removes the discipline prefix from navigation links. Project pages use paths such as `/meatng` on the UI/UX site and `/collections/afriscale-branding` on the graphic site. Legacy `/uiux/...` and `/graphic/...` addresses redirect to their respective portfolio hosts. Local previews retain the prefixed paths so both can be tested on one server.
+
+Run `node scripts/check-routing.cjs` to check host routing and legacy link handling.

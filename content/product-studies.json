@@ -5,12 +5,63 @@
     "role": "I designed the MeatNG mobile app as part of my role at Loxford Trading Limited.",
     "sections": [
       {
-        "title": "The product",
-        "text": "MeatNG brings beef, poultry, and specialty cuts into a mobile ordering experience. Alongside individual purchases, the prototype introduces recurring meat boxes and the Meat Lovers Club."
+        "id": "overview",
+        "label": "OVERVIEW",
+        "title": "From choosing cuts to choosing a recurring box",
+        "paragraphs": [
+          "MeatNG brings beef, poultry, and specialty cuts into a mobile shopping experience. The product also introduces recurring boxes and the Meat Lovers Club, so the interface has more to explain than a standard product catalogue.",
+          "A person considering a box needs to understand what it contains, how much it costs, how often the charge repeats, and how much control they retain over delivery. This case study focuses on how the introduction and plan cards communicate those decisions."
+        ]
       },
       {
-        "title": "Introducing the service",
-        "text": "The onboarding presents one benefit at a time. Large product and lifestyle images lead each screen, followed by a short headline, supporting copy, and a clear next action. The green and white palette carries the MeatNG identity through the introduction.",
+        "id": "challenge",
+        "label": "THE CHALLENGE",
+        "title": "Make the commitment clear before asking for it",
+        "paragraphs": [
+          "A recurring order creates several questions at once. A compelling food photograph may attract attention, but it cannot explain the delivery cycle, quantity, or flexibility of the plan. Those details need a clear place in the experience.",
+          "The challenge is to introduce the service without overwhelming the first screen, then make each plan specific enough to compare. The interface also needs to distinguish returning customers from people who are just getting started."
+        ]
+      },
+      {
+        "id": "goals",
+        "label": "DESIGN GOALS",
+        "title": "Help people understand, compare, and continue",
+        "paragraphs": [
+          "The experience needs to explain the service, make the plans easy to compare, and give both new and returning customers a clear route forward."
+        ],
+        "points": [
+          {
+            "title": "Explain flexibility early",
+            "text": "Show that boxes can be built, paused, skipped, or rescheduled before the person commits to a recurring order."
+          },
+          {
+            "title": "Make each plan concrete",
+            "text": "Bring the product image, price per cycle, box weight, and plan type into the same card."
+          },
+          {
+            "title": "Keep the next action clear",
+            "text": "Use a prominent Get Started action and a separate Login route for returning customers."
+          }
+        ]
+      },
+      {
+        "id": "structure",
+        "label": "EXPERIENCE STRUCTURE",
+        "title": "Introduce the offer, then make it specific",
+        "paragraphs": [
+          "The introduction presents a benefit with a large image and a short explanation. The monthly-box message establishes the offer and the flexibility around it. Account actions then provide a route into the product.",
+          "The plan-selection experience moves from that broad promise to concrete products. A named plan, quantity, price, and next action appear together, so the person can inspect an offer without piecing it together from separate screens."
+        ]
+      },
+      {
+        "id": "onboarding",
+        "label": "SCREEN WALKTHROUGH",
+        "title": "Explain the service in one focused introduction",
+        "paragraphs": [
+          "The monthly-box screen leads with a photograph of packaged meat and the headline “Flexible monthly boxes you control.” The copy below names the actions that make that control meaningful: building a box and changing future deliveries.",
+          "The headline gives the first level of information, while the supporting sentence supplies the detail. Green emphasises the central message and primary action, and the surrounding white space separates the explanation from the account controls.",
+          "Get Started and Login serve different intentions. Keeping them distinct lets a returning customer bypass the introduction without making the first-time action less prominent."
+        ],
         "visuals": [
           {
             "image": "/assets/uiux/screens/meatng-boxes.png",
@@ -20,8 +71,14 @@
         ]
       },
       {
-        "title": "Making recurring orders understandable",
-        "text": "The monthly-box screen explains that customers can build a box and pause, skip, or reschedule deliveries. Putting that information before the shopping experience makes the subscription offer and its flexibility visible from the start.",
+        "id": "plans",
+        "label": "SCREEN WALKTHROUGH",
+        "title": "Turn a plan into something the customer can compare",
+        "paragraphs": [
+          "The Chicken Crate card makes the offer tangible through a product photograph, a descriptive name, and the Standard plan label. The description explains the package before the person reaches the price and quantity.",
+          "The displayed ₦24,000 price includes a “/cycle” qualifier. The 5kg box label and “5kg fixed” note describe the quantity. These are different pieces of information, so their hierarchy helps the person distinguish the cost from what they receive.",
+          "The Get Started action sits at the end of the card. This places the decision after the supporting information. Repeating that structure across plans can support comparison, although its effectiveness would need to be tested with customers."
+        ],
         "visuals": [
           {
             "image": "/assets/uiux/screens/meatng-chicken.png",
@@ -31,16 +88,70 @@
         ]
       },
       {
-        "title": "Showing value beyond the order",
-        "text": "The Meat Lovers Club screen introduces rewards, priority access, special offers, and member content. A shared-meal image connects these benefits to the social experience around food."
+        "id": "visual-system",
+        "label": "VISUAL DIRECTION",
+        "title": "Use product imagery and consistent hierarchy",
+        "paragraphs": [
+          "Large food images carry much of the visual identity. Green connects the introduction, headings, prices, and primary actions, while neutral surfaces keep the product information readable.",
+          "The card structure separates imagery, descriptive content, price, quantity, and action. This is especially useful on a narrow screen, where several plans may appear in a long vertical list. Consistency gives the customer a predictable place to find each detail."
+        ]
+      },
+      {
+        "id": "tradeoffs",
+        "label": "DESIGN CONSIDERATIONS",
+        "title": "Balance a persuasive offer with practical detail",
+        "paragraphs": [
+          "The introduction needs to communicate confidence without hiding the commitment involved in a recurring box. Leading with flexibility is useful only if the ordering and account-management experience continues to explain how those controls work.",
+          "The plan card also carries a lot of information. A design review should consider whether the description is short enough to scan, whether the per-cycle cost is prominent enough, and whether fixed quantities and optional additions are clearly distinguished."
+        ]
+      },
+      {
+        "id": "validation",
+        "label": "NEXT VALIDATION",
+        "title": "Questions to answer with customers",
+        "paragraphs": [
+          "The next usability checks should focus on whether customers understand the recurring offer and can compare plans confidently."
+        ],
+        "points": [
+          {
+            "title": "Understanding the commitment",
+            "text": "Can a first-time customer explain the delivery cycle and the ability to pause or skip after reading the introduction?"
+          },
+          {
+            "title": "Comparing plans",
+            "text": "Can someone identify the box quantity, recurring price, and plan type without assistance?"
+          },
+          {
+            "title": "Choosing the next step",
+            "text": "Do returning customers find Login, and do new customers understand what happens after Get Started?"
+          }
+        ]
+      },
+      {
+        "id": "reflection",
+        "label": "REFLECTION",
+        "title": "The offer should stay understandable all the way through",
+        "paragraphs": [
+          "The selected interface work connects the service introduction with a more detailed plan card. The strongest part of that connection is the shift from a simple benefit statement to concrete information about the product.",
+          "The next step is to check that understanding through the complete ordering journey. For a recurring food service, the quality of the experience depends on how clearly it explains the ongoing commitment as well as the first purchase."
+        ]
       }
     ],
-    "flows": [
-      "Discover the service",
-      "Understand monthly boxes",
-      "Explore member benefits",
-      "Get started"
-    ]
+    "summary": [
+      {
+        "label": "Project",
+        "value": "MeatNG mobile app"
+      },
+      {
+        "label": "Organisation",
+        "value": "Loxford Trading Limited"
+      },
+      {
+        "label": "Focus",
+        "value": "Food commerce and recurring boxes"
+      }
+    ],
+    "subtitle": "Making a recurring food order easier to understand."
   },
   "bpayex": {
     "source": "https://www.figma.com/design/vQc3q36Vf0rYE3FmTcxUrQ/Product-v.2.1?node-id=165-20676",
@@ -48,12 +159,63 @@
     "role": "I worked on the redesign and rebrand of Bpayex mobile and web experiences while working part-time at Bonustech.",
     "sections": [
       {
-        "title": "The product",
-        "text": "Bpayex brings cryptocurrency trading and wallet activity into one product. Its interface needs to make balances, transaction types, and the next step easy to distinguish across mobile and web."
+        "id": "overview",
+        "label": "OVERVIEW",
+        "title": "A consistent experience for digital-asset activity",
+        "paragraphs": [
+          "Bpayex combines cryptocurrency trading, wallet activity, and local-currency transactions. My work on the product covered a redesign and rebrand across mobile and web while working part-time at Bonustech.",
+          "This case study looks closely at the deposit and network-selection screens. They show how the interface presents technical transaction information, separates a network decision from the destination details, and supports the action of copying a wallet address."
+        ]
       },
       {
-        "title": "Keeping deposit details together",
-        "text": "The deposit screen brings the selected asset, QR code, network, wallet address, and copy action into one view. Keeping these details together lets the person check the destination before using it.",
+        "id": "challenge",
+        "label": "THE CHALLENGE",
+        "title": "Keep the asset, network, and destination understandable",
+        "paragraphs": [
+          "A crypto deposit involves several details that can look similar while serving different purposes. The chosen asset identifies what is being received. The network specifies the transfer route. The address identifies the destination.",
+          "The interface needs to make those relationships visible without forcing the person to remember information across several views. Network and address details also need enough emphasis to support careful checking before an external transfer."
+        ]
+      },
+      {
+        "id": "goals",
+        "label": "DESIGN GOALS",
+        "title": "Give important transaction details a clear hierarchy",
+        "paragraphs": [
+          "The deposit flow needs to maintain transaction context, make network selection deliberate, and provide a destination that is easy to check and use."
+        ],
+        "points": [
+          {
+            "title": "Maintain context",
+            "text": "Keep the selected asset and available balance visible while the person reviews the deposit destination."
+          },
+          {
+            "title": "Separate the network decision",
+            "text": "Give network selection its own screen with supporting deposit information."
+          },
+          {
+            "title": "Make the destination usable",
+            "text": "Provide a QR code and a copy action alongside the written address."
+          }
+        ]
+      },
+      {
+        "id": "structure",
+        "label": "FLOW STRUCTURE",
+        "title": "Treat a transaction as a sequence of decisions",
+        "paragraphs": [
+          "The broader mobile designs include coin and network selection, transaction details, review, authorisation, and completion states. Separating these moments makes the structure of a transaction visible in the interface.",
+          "Within the selected deposit flow, the person can review the current destination or open network selection. Returning to the deposit view brings the asset, network, QR code, and address back together before the address is used."
+        ]
+      },
+      {
+        "id": "deposit",
+        "label": "SCREEN WALKTHROUGH",
+        "title": "Bring the deposit destination into one view",
+        "paragraphs": [
+          "The deposit screen starts with the selected asset and available balance. Below that, the QR code provides a visual way to use the destination. The written address and copy controls support a second route.",
+          "The network field appears immediately above the address. This keeps a choice that affects the transfer close to the destination information. The main Copy Address button is separated at the bottom of the view and uses the brand’s blue treatment to stand out.",
+          "A warning block sits near the address, where it can be read before copying. Its contrasting border helps distinguish cautionary information from the other details. Its wording must remain consistent with the selected network."
+        ],
         "visuals": [
           {
             "image": "/assets/uiux/screens/bpayex-deposit.png",
@@ -63,8 +225,14 @@
         ]
       },
       {
-        "title": "Making network selection explicit",
-        "text": "A separate selection screen lists the available networks with minimum-deposit and confirmation information. This gives the network choice its own step before returning to the deposit details.",
+        "id": "networks",
+        "label": "SCREEN WALKTHROUGH",
+        "title": "Make network selection a deliberate step",
+        "paragraphs": [
+          "The network-selection view removes the QR code and address so that the person can focus on the available options. Each option has a network label with additional deposit and confirmation information below it.",
+          "This structure creates space for explaining differences without compressing every detail into a single dropdown label. A back control returns to the deposit screen, maintaining a clear relationship between the selection and the transaction context.",
+          "The hierarchy should help people distinguish the network name from the supporting metadata. It does not replace the need to check the source and destination networks before transferring assets."
+        ],
         "visuals": [
           {
             "image": "/assets/uiux/screens/bpayex-network.png",
@@ -74,17 +242,70 @@
         ]
       },
       {
-        "title": "Designing for more than the happy path",
-        "text": "Supporting states include BVN failure, registration completion, copied-address feedback, and local-currency top-up. Showing these alongside the core flows makes the less straightforward moments part of the interface design."
+        "id": "states",
+        "label": "SUPPORTING STATES",
+        "title": "Include feedback and exceptions in the experience",
+        "paragraphs": [
+          "The wider design work includes copied-address feedback, registration completion, BVN failure, and local-currency top-up states. These moments matter because a transaction experience includes the responses to actions as well as the actions themselves.",
+          "Copied-address feedback should make it clear that the copy action succeeded. Error states should explain what needs attention and what the person can do next. Completion states should identify the transaction’s result without relying on colour alone."
+        ]
+      },
+      {
+        "id": "review",
+        "label": "DESIGN REVIEW",
+        "title": "Check consistency as closely as hierarchy",
+        "paragraphs": [
+          "An important review point appears in the deposit example: the selected network reads ERC 20 while the warning mentions BEP20. The warning and the selected network need to agree before the interface can provide reliable guidance.",
+          "This highlights why transaction copy, network labels, and state changes should be reviewed together. A clear visual hierarchy needs equally clear and consistent transaction information."
+        ]
+      },
+      {
+        "id": "validation",
+        "label": "NEXT VALIDATION",
+        "title": "Test understanding before measuring speed",
+        "paragraphs": [
+          "The next usability checks should prioritise transaction understanding and consistency before measuring how quickly someone completes the flow."
+        ],
+        "points": [
+          {
+            "title": "Network comprehension",
+            "text": "Can people distinguish the selected asset, network, and receiving address and explain what must match before a transfer?"
+          },
+          {
+            "title": "Copy feedback",
+            "text": "Do people recognise that the address was copied and know where it will be used next?"
+          },
+          {
+            "title": "State consistency",
+            "text": "When the network changes, do the address, QR code, warning, and supporting details remain consistent?"
+          }
+        ]
+      },
+      {
+        "id": "reflection",
+        "label": "REFLECTION",
+        "title": "A clear financial interface must also be internally consistent",
+        "paragraphs": [
+          "The selected screens give each part of a deposit a defined place and separate the network decision from the destination view. That provides a useful structure for reviewing and using transaction information.",
+          "The work also shows that visual clarity alone is not enough. Labels, warnings, and transaction state need to tell the same story. Continued review and validation should focus on that relationship as carefully as the page hierarchy."
+        ]
       }
     ],
-    "flows": [
-      "Choose coin or network",
-      "Enter transaction details",
-      "Review",
-      "Authorise",
-      "Confirm completion"
-    ]
+    "summary": [
+      {
+        "label": "Project",
+        "value": "Bpayex redesign and rebrand"
+      },
+      {
+        "label": "Organisation",
+        "value": "Bonustech"
+      },
+      {
+        "label": "Surfaces",
+        "value": "Mobile and web"
+      }
+    ],
+    "subtitle": "Making the details of a crypto transaction easier to check."
   },
   "goalpaddy": {
     "source": "https://www.figma.com/design/6Vx9ytNkvunSYPFFjDjYgz/TidyMind?node-id=3323-2387",
@@ -92,12 +313,63 @@
     "role": "I contributed to GoalPaddy alongside other designers during my internship at Stardelite Solutions.",
     "sections": [
       {
-        "title": "The product",
-        "text": "GoalPaddy helps people turn ambitions into milestones and daily tasks. The design work connects the initial setup of a goal with the steps that follow, keeping planning and follow-through in the same experience."
+        "id": "overview",
+        "label": "OVERVIEW",
+        "title": "Connect the goal with the work that follows",
+        "paragraphs": [
+          "GoalPaddy is a goal planning and accountability product that connects goal creation with milestones, daily tasks, and ongoing progress. I contributed alongside other designers during my internship at Stardelite Solutions.",
+          "The selected flow follows the transition from defining a goal to receiving a weekly breakdown. It asks about constraints, establishes a time frame, and then presents a more manageable outline of the work ahead."
+        ]
       },
       {
-        "title": "Starting with the person’s constraints",
-        "text": "The goal setup asks about constraints before moving to a plan. Selectable options and a custom response let the person describe the limits they need the plan to account for. A progress indicator keeps the current step visible.",
+        "id": "challenge",
+        "label": "THE CHALLENGE",
+        "title": "Make planning feel specific without making setup overwhelming",
+        "paragraphs": [
+          "A broad ambition is easy to state but harder to translate into action. A useful plan needs context: the person’s limitations, the time available, and the steps involved. Asking for all of that in one form can create a demanding starting point.",
+          "The design challenge is to gather enough context for the next step while keeping the current question easy to understand. After setup, the interface needs to show a plan that can be inspected without presenting every task at once."
+        ]
+      },
+      {
+        "id": "goals",
+        "label": "DESIGN GOALS",
+        "title": "Keep context, progress, and the next action visible",
+        "paragraphs": [
+          "The planning flow needs to reflect the person’s situation, keep each setup step focused, and make the resulting plan easy to inspect."
+        ],
+        "points": [
+          {
+            "title": "Make the goal personal",
+            "text": "Ask about constraints and offer a custom answer so the setup can reflect more than a standard scenario."
+          },
+          {
+            "title": "Keep setup focused",
+            "text": "Present a clear question, a small set of choices, and one Continue action at each stage."
+          },
+          {
+            "title": "Make the plan approachable",
+            "text": "Group the breakdown into weekly stages that can be scanned and opened individually."
+          }
+        ]
+      },
+      {
+        "id": "approach",
+        "label": "DESIGN APPROACH",
+        "title": "Move from structure to detailed layouts",
+        "paragraphs": [
+          "The design work is organised into a design system and components, low-fidelity wireframes, mid-fidelity wireframes, and high-fidelity layouts. This progression makes it possible to consider the structure of the experience separately from its final visual treatment.",
+          "The final layouts cover mobile web, tablet web, desktop web, and the mobile app. Shared components such as chips and reminder chips sit alongside those layouts. My contribution formed part of this collaborative design work."
+        ]
+      },
+      {
+        "id": "constraints",
+        "label": "SCREEN WALKTHROUGH",
+        "title": "Start with the person’s constraints",
+        "paragraphs": [
+          "The constraints screen keeps the current goal above a direct question. Suggested answers offer starting points, while Custom leaves room for a limitation that is not listed.",
+          "The progress indicator shows that this is one stage in a longer setup. The Continue action stays separate from the answer choices, helping distinguish selecting an answer from moving forward.",
+          "This arrangement reduces the amount of content competing for attention at once. It also makes the quality of the suggested choices important: they should be understandable, relevant, and appropriate to the goal being created."
+        ],
         "visuals": [
           {
             "image": "/assets/uiux/screens/goalpaddy-constraints.png",
@@ -107,8 +379,14 @@
         ]
       },
       {
-        "title": "Giving the goal a time frame",
-        "text": "The next step asks when the person wants to achieve the goal. Preset durations offer quick choices while a custom option keeps the time frame flexible. The current goal remains visible above the question.",
+        "id": "timeline",
+        "label": "SCREEN WALKTHROUGH",
+        "title": "Give the ambition a time frame",
+        "paragraphs": [
+          "The next screen asks when the person wants to achieve the goal. Preset durations support a quick decision, and Custom preserves flexibility for a different time frame. The goal itself remains visible above the question.",
+          "The same question-and-choice structure carries over from the previous step. This keeps the interaction familiar while the information being collected changes. The progress indicator also advances, giving a visible sense of movement through setup.",
+          "A time frame is a planning input rather than a guarantee. The experience should continue to make room for adjusting the plan when the person’s circumstances change."
+        ],
         "visuals": [
           {
             "image": "/assets/uiux/screens/goalpaddy-timeline.png",
@@ -118,8 +396,14 @@
         ]
       },
       {
-        "title": "Breaking the goal into manageable steps",
-        "text": "The breakdown screen turns the goal into a sequence of weekly stages. Collapsible rows keep the overview compact while allowing the person to inspect each stage in more detail.",
+        "id": "breakdown",
+        "label": "SCREEN WALKTHROUGH",
+        "title": "Make a large goal easier to inspect",
+        "paragraphs": [
+          "The breakdown view changes the interaction from answering a question to reviewing an outline. A short introduction connects the plan to the goal, followed by a sequence of weekly stages.",
+          "Collapsible rows keep the first view compact. The person can scan the sequence before opening the detail for a particular week. This creates a hierarchy between the overall plan, a weekly stage, and the tasks within that stage.",
+          "The Continue action marks a transition after reviewing the outline. Its meaning should remain clear: the person needs to understand whether they are accepting the plan, saving it, or moving to another review step."
+        ],
         "visuals": [
           {
             "image": "/assets/uiux/screens/goalpaddy-breakdown.png",
@@ -127,13 +411,62 @@
             "caption": "A weekly outline makes the plan easier to scan before opening individual steps."
           }
         ]
+      },
+      {
+        "id": "visual-system",
+        "label": "VISUAL DIRECTION",
+        "title": "Use consistency to support a focused task",
+        "paragraphs": [
+          "The selected screens use light surfaces, dark text, muted green emphasis, rounded answer chips, and consistent primary actions. The restrained palette keeps the question and the choices at the centre of the view.",
+          "The repeated position of the goal, question, progress indicator, and Continue action connects the stages of the flow. The weekly breakdown then reuses the same visual language while introducing a different content structure."
+        ]
+      },
+      {
+        "id": "validation",
+        "label": "NEXT VALIDATION",
+        "title": "Check whether the plan is understood and feels usable",
+        "paragraphs": [
+          "The next usability checks should focus on how people answer setup questions, understand the breakdown, and maintain control over their plan."
+        ],
+        "points": [
+          {
+            "title": "Answering setup questions",
+            "text": "Do people understand the suggested constraints and find Custom when none of the suggestions applies?"
+          },
+          {
+            "title": "Understanding the breakdown",
+            "text": "Can someone explain the weekly structure and find the detail for a specific stage?"
+          },
+          {
+            "title": "Maintaining control",
+            "text": "Is it clear how to change a deadline, revise an answer, or adjust a plan before continuing?"
+          }
+        ]
+      },
+      {
+        "id": "reflection",
+        "label": "REFLECTION",
+        "title": "A plan needs a clear route back to everyday action",
+        "paragraphs": [
+          "The selected flow makes an ambition more specific by collecting constraints and a time frame, then presenting a weekly outline. That connection between setup and breakdown is the central idea in this part of the product.",
+          "The next area to validate is how well the outline translates into daily use. A clear creation flow is only the beginning: people also need to recognise the next action, return to the plan, and make changes when their situation changes."
+        ]
       }
     ],
-    "flows": [
-      "Log in and onboard",
-      "Create a goal",
-      "Break it into steps",
-      "Continue with the plan"
-    ]
+    "summary": [
+      {
+        "label": "Project",
+        "value": "GoalPaddy"
+      },
+      {
+        "label": "Organisation",
+        "value": "Stardelite Solutions"
+      },
+      {
+        "label": "Contribution",
+        "value": "UI/UX design internship, team project"
+      }
+    ],
+    "subtitle": "Turning an ambition into a plan someone can act on."
   }
 }

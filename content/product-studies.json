@@ -65,5 +65,38 @@
     "visualTitle": "Explore the original product designs",
     "visualText": "The embedded Figma file opens on the mobile-app page. Pan and zoom to inspect the screens, or open the file in Figma for a larger view.",
     "embed": "https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Fdesign%2FvQc3q36Vf0rYE3FmTcxUrQ%2FProduct-v.2.1%3Fnode-id%3D165-20676"
+  },
+  "goalpaddy": {
+    "source": "https://www.figma.com/design/6Vx9ytNkvunSYPFFjDjYgz/TidyMind?node-id=3323-2387",
+    "sourceLabel": "Open GoalPaddy designs in Figma",
+    "intro": "A goal planning and accountability product that connects goal creation, breakdown, and ongoing progress across mobile and web.",
+    "role": "I contributed to GoalPaddy alongside other designers during my internship at Stardelite Solutions.",
+    "sections": [
+      {
+        "title": "The product",
+        "text": "GoalPaddy helps people turn ambitions into milestones and daily tasks. The design work connects the initial setup of a goal with the steps that follow, keeping planning and follow-through in the same experience."
+      },
+      {
+        "title": "Developing the interface in stages",
+        "text": "The source file separates the design system, low-fidelity wireframes, mid-fidelity wireframes, and high-fidelity layouts. This makes the progression from structure to detailed interface visible alongside the reusable components."
+      },
+      {
+        "title": "Connecting goal creation to the next step",
+        "text": "The final designs group goal creation and post-breakdown flows separately, with login, onboarding, and draft states nearby. That structure makes it possible to review how people enter the product, create a goal, and continue after breaking it down."
+      },
+      {
+        "title": "Carrying the experience across screen sizes",
+        "text": "The high-fidelity page includes mobile-web, tablet-web, desktop-web, and mobile-app layouts. Shared components such as chips and reminder chips appear alongside these views, keeping recurring interface elements available across the different layouts."
+      }
+    ],
+    "flows": [
+      "Log in and onboard",
+      "Create a goal",
+      "Break it into steps",
+      "Continue with the plan"
+    ],
+    "visualTitle": "Explore the original GoalPaddy designs",
+    "visualText": "The original design file is titled TidyMind. Explore its design system, wireframe stages, and high-fidelity mobile, tablet, and desktop layouts below, or open it in Figma for a larger view.",
+    "embed": "https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Fdesign%2F6Vx9ytNkvunSYPFFjDjYgz%2FTidyMind%3Fnode-id%3D3323-2387"
   }
 }

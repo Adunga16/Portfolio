@@ -1,7 +1,6 @@
 {
   "meatng": {
     "source": "https://www.figma.com/proto/kRS8BFPiKj3v58s53SLum2/Loxford-and-Fooding-Branding-Board-Copy?node-id=7149-317&starting-point-node-id=8343%3A391&scaling=scale-down&content-scaling=fixed",
-    "sourceLabel": "Open MeatNG prototype in Figma",
     "intro": "A mobile shopping experience for ordering meat, managing delivery boxes, and discovering member benefits.",
     "role": "I designed the MeatNG mobile app as part of my role at Loxford Trading Limited.",
     "sections": [
@@ -11,11 +10,25 @@
       },
       {
         "title": "Introducing the service",
-        "text": "The onboarding presents one benefit at a time. Large product and lifestyle images lead each screen, followed by a short headline, supporting copy, and a clear next action. The green and white palette carries the MeatNG identity through the introduction."
+        "text": "The onboarding presents one benefit at a time. Large product and lifestyle images lead each screen, followed by a short headline, supporting copy, and a clear next action. The green and white palette carries the MeatNG identity through the introduction.",
+        "visuals": [
+          {
+            "image": "/assets/uiux/screens/meatng-boxes.png",
+            "alt": "MeatNG onboarding introducing flexible monthly meat boxes",
+            "caption": "The introduction pairs the product offer with a short explanation of flexible delivery and clear account actions."
+          }
+        ]
       },
       {
         "title": "Making recurring orders understandable",
-        "text": "The monthly-box screen explains that customers can build a box and pause, skip, or reschedule deliveries. Putting that information before the shopping experience makes the subscription offer and its flexibility visible from the start."
+        "text": "The monthly-box screen explains that customers can build a box and pause, skip, or reschedule deliveries. Putting that information before the shopping experience makes the subscription offer and its flexibility visible from the start.",
+        "visuals": [
+          {
+            "image": "/assets/uiux/screens/meatng-chicken.png",
+            "alt": "MeatNG Chicken Crate plan card with product image, price, box weight and Get Started action",
+            "caption": "The plan card groups the product, delivery-cycle price, box weight, and next action together."
+          }
+        ]
       },
       {
         "title": "Showing value beyond the order",
@@ -27,14 +40,10 @@
       "Understand monthly boxes",
       "Explore member benefits",
       "Get started"
-    ],
-    "visualTitle": "Explore the mobile app",
-    "visualText": "Move through the original Figma prototype to see the screens and interactions in context.",
-    "embed": "https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Fproto%2FkRS8BFPiKj3v58s53SLum2%2FLoxford-and-Fooding-Branding-Board-Copy%3Fnode-id%3D7149-317%26starting-point-node-id%3D8343%253A391%26scaling%3Dscale-down%26content-scaling%3Dfixed"
+    ]
   },
   "bpayex": {
     "source": "https://www.figma.com/design/vQc3q36Vf0rYE3FmTcxUrQ/Product-v.2.1?node-id=165-20676",
-    "sourceLabel": "Open Bpayex designs in Figma",
     "intro": "A redesign and rebrand spanning Bpayex mobile and web experiences for digital assets and local-currency transactions.",
     "role": "I worked on the redesign and rebrand of Bpayex mobile and web experiences while working part-time at Bonustech.",
     "sections": [
@@ -43,16 +52,30 @@
         "text": "Bpayex brings cryptocurrency trading and wallet activity into one product. Its interface needs to make balances, transaction types, and the next step easy to distinguish across mobile and web."
       },
       {
-        "title": "Organising a complex product",
-        "text": "The design file separates the mobile app, web app, website, administration, and design system. This keeps the different surfaces visible while allowing related product flows to be reviewed together."
+        "title": "Keeping deposit details together",
+        "text": "The deposit screen brings the selected asset, QR code, network, wallet address, and copy action into one view. Keeping these details together lets the person check the destination before using it.",
+        "visuals": [
+          {
+            "image": "/assets/uiux/screens/bpayex-deposit.png",
+            "alt": "Bpayex deposit screen with asset, QR code, network and address",
+            "caption": "A single deposit view makes the asset and destination visible alongside the address-copy action."
+          }
+        ]
       },
       {
-        "title": "Making transaction stages explicit",
-        "text": "The mobile designs include separate screens for selecting a coin or network, entering transaction details, reviewing a withdrawal, authorising it, and confirming completion. These stages give each decision and result its own place in the flow."
+        "title": "Making network selection explicit",
+        "text": "A separate selection screen lists the available networks with minimum-deposit and confirmation information. This gives the network choice its own step before returning to the deposit details.",
+        "visuals": [
+          {
+            "image": "/assets/uiux/screens/bpayex-network.png",
+            "alt": "Bpayex network selection screen listing deposit networks",
+            "caption": "Network options carry supporting transaction details beneath each label."
+          }
+        ]
       },
       {
         "title": "Designing for more than the happy path",
-        "text": "The file also includes BVN failure, registration completion, copied-address feedback, and local-currency top-up states. Showing these alongside the core flows makes the less straightforward moments part of the interface design."
+        "text": "Supporting states include BVN failure, registration completion, copied-address feedback, and local-currency top-up. Showing these alongside the core flows makes the less straightforward moments part of the interface design."
       }
     ],
     "flows": [
@@ -61,14 +84,10 @@
       "Review",
       "Authorise",
       "Confirm completion"
-    ],
-    "visualTitle": "Explore the original product designs",
-    "visualText": "The embedded Figma file opens on the mobile-app page. Pan and zoom to inspect the screens, or open the file in Figma for a larger view.",
-    "embed": "https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Fdesign%2FvQc3q36Vf0rYE3FmTcxUrQ%2FProduct-v.2.1%3Fnode-id%3D165-20676"
+    ]
   },
   "goalpaddy": {
     "source": "https://www.figma.com/design/6Vx9ytNkvunSYPFFjDjYgz/TidyMind?node-id=3323-2387",
-    "sourceLabel": "Open GoalPaddy designs in Figma",
     "intro": "A goal planning and accountability product that connects goal creation, breakdown, and ongoing progress across mobile and web.",
     "role": "I contributed to GoalPaddy alongside other designers during my internship at Stardelite Solutions.",
     "sections": [
@@ -77,16 +96,37 @@
         "text": "GoalPaddy helps people turn ambitions into milestones and daily tasks. The design work connects the initial setup of a goal with the steps that follow, keeping planning and follow-through in the same experience."
       },
       {
-        "title": "Developing the interface in stages",
-        "text": "The source file separates the design system, low-fidelity wireframes, mid-fidelity wireframes, and high-fidelity layouts. This makes the progression from structure to detailed interface visible alongside the reusable components."
+        "title": "Starting with the person’s constraints",
+        "text": "The goal setup asks about constraints before moving to a plan. Selectable options and a custom response let the person describe the limits they need the plan to account for. A progress indicator keeps the current step visible.",
+        "visuals": [
+          {
+            "image": "/assets/uiux/screens/goalpaddy-constraints.png",
+            "alt": "GoalPaddy goal setup asking about constraints with suggested and custom answers",
+            "caption": "Constraints are collected within the goal-creation flow, before the plan is presented."
+          }
+        ]
       },
       {
-        "title": "Connecting goal creation to the next step",
-        "text": "The final designs group goal creation and post-breakdown flows separately, with login, onboarding, and draft states nearby. That structure makes it possible to review how people enter the product, create a goal, and continue after breaking it down."
+        "title": "Giving the goal a time frame",
+        "text": "The next step asks when the person wants to achieve the goal. Preset durations offer quick choices while a custom option keeps the time frame flexible. The current goal remains visible above the question.",
+        "visuals": [
+          {
+            "image": "/assets/uiux/screens/goalpaddy-timeline.png",
+            "alt": "GoalPaddy goal setup offering preset and custom time frames",
+            "caption": "The goal and deadline question stay together, with a clear Continue action."
+          }
+        ]
       },
       {
-        "title": "Carrying the experience across screen sizes",
-        "text": "The high-fidelity page includes mobile-web, tablet-web, desktop-web, and mobile-app layouts. Shared components such as chips and reminder chips appear alongside these views, keeping recurring interface elements available across the different layouts."
+        "title": "Breaking the goal into manageable steps",
+        "text": "The breakdown screen turns the goal into a sequence of weekly stages. Collapsible rows keep the overview compact while allowing the person to inspect each stage in more detail.",
+        "visuals": [
+          {
+            "image": "/assets/uiux/screens/goalpaddy-breakdown.png",
+            "alt": "GoalPaddy detailed goal breakdown organised into weekly stages",
+            "caption": "A weekly outline makes the plan easier to scan before opening individual steps."
+          }
+        ]
       }
     ],
     "flows": [
@@ -94,9 +134,6 @@
       "Create a goal",
       "Break it into steps",
       "Continue with the plan"
-    ],
-    "visualTitle": "Explore the original GoalPaddy designs",
-    "visualText": "The original design file is titled TidyMind. Explore its design system, wireframe stages, and high-fidelity mobile, tablet, and desktop layouts below, or open it in Figma for a larger view.",
-    "embed": "https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Fdesign%2F6Vx9ytNkvunSYPFFjDjYgz%2FTidyMind%3Fnode-id%3D3323-2387"
+    ]
   }
 }

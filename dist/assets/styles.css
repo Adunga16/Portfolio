@@ -90,3 +90,12 @@
 .study-figma-frame{display:block;width:100%;height:850px;border:1px solid var(--color-line);border-radius:16px;background:#181818;margin-block:2rem 1rem}
 .study-source-link{color:var(--color-ink);text-underline-offset:5px}
 @media(max-width:600px){.study-figma-frame{height:740px}.study-section{padding-block:2.5rem}.study-flow li{flex-basis:42%;padding:18px}}
+
+/* Selected UI screens replace external design-file viewers. */
+.study-screen-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;margin-top:2rem;max-width:760px}
+.study-screen{margin:0}.study-screen-image{padding:clamp(24px,5vw,56px);border:1px solid var(--color-line);border-radius:20px;background:var(--color-surface);display:flex;justify-content:center}
+.study-screen-image .collection-artwork{width:auto;max-width:100%;margin:0}.study-screen-image .artwork-open{display:block;background:transparent}
+.study-screen-image .collection-image{height:auto;aspect-ratio:auto;max-height:none;background:transparent;border-radius:0}
+.study-screen-image .collection-image img{position:static;display:block;width:auto;max-width:100%;height:auto;max-height:700px;object-fit:contain;transform:none}
+.study-screen-image .collection-image>span,.study-screen-image .collection-artwork-meta{display:none}
+.study-screen figcaption{font-size:1rem;line-height:1.65;margin-top:1rem;color:var(--color-muted);max-width:650px}
